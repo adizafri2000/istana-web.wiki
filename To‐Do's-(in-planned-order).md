@@ -1,0 +1,7 @@
+- [x] Init repository
+- [x] Init project (react, next etc)
+- [x] Create branch for development works
+- [ ] Design and build UI
+- [ ] Integrate with Supabase DB via driver/API
+- [ ] Integrate with Supabase Auth
+- [ ] Setup Vercel deployment (pipeline, env etc)
